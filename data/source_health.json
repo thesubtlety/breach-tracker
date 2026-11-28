@@ -1,7 +1,22 @@
 {
-  "run_at": "2026-11-27T16:39:31+00:00",
+  "run_at": "2026-11-28T15:31:52+00:00",
   "health": {
     "counts": {
+      "sec_edgar": 49,
+      "hhs": 62,
+      "maine_ag": 0,
+      "california_ag": 73,
+      "texas_ag": 90,
+      "washington_ag": 14,
+      "vermont_ag": 93,
+      "oregon_doj": 24,
+      "south_carolina": 15,
+      "hibp": 6,
+      "ransomware_live": 100,
+      "rss": 23,
+      "mastodon": 30
+    },
+    "previous_counts": {
       "sec_edgar": 54,
       "hhs": 53,
       "maine_ag": 0,
@@ -16,21 +31,6 @@
       "rss": 21,
       "mastodon": 23
     },
-    "previous_counts": {
-      "sec_edgar": 61,
-      "hhs": 59,
-      "maine_ag": 0,
-      "california_ag": 82,
-      "texas_ag": 109,
-      "washington_ag": 16,
-      "vermont_ag": 102,
-      "oregon_doj": 26,
-      "south_carolina": 17,
-      "hibp": 7,
-      "ransomware_live": 100,
-      "rss": 21,
-      "mastodon": 26
-    },
     "problems": [
       "maine_ag: zero candidates two runs in a row"
     ],
@@ -39,32 +39,33 @@
   "links": {
     "checked": 20,
     "dead": [
-      "https://www.bleepingcomputer.com/news/security/computer-hardware-giant-gigabyte-hit-by-ransomexx-ransomware/;",
-      "https://databreaches.net/2026/11/26/australias-flight-centre-data-breach-exposes-customer-records-and-passport-details/",
-      "http://www.wearecentralpa.com/news/patient-info-taken-from-medical-center"
+      "https://www.neowin.net/news/tumblr-claimed-that-a-data-breach-affected-a-set-of-users-turns-out-to-be-over-60m",
+      "https://therecord.media/starbucks-bic-morrisons-blue-yonder-supply-chain-attack-ransomware;",
+      "https://www.mypalmbeachpost.com/news/local/update-wellington-data-breach-hit-more-customers-than-first-reported/0HS8cpVZwv1GHz2YpPQTHN/;",
+      "https://securitydiscovery.com/iranian-ride-hailing-app-database-exposure/,https://financialtribune.com/articles/sci-tech/97520/massive-data-leak-hits-ride-hailing-firm-in-iran"
     ],
-    "dead_rate": 0.15
+    "dead_rate": 0.2
   },
   "quotes": {
-    "checked": 18,
-    "confirmed": 15,
+    "checked": 20,
+    "confirmed": 17,
     "missing": [
       {
-        "id": "8ff2228e14ead959e65a9ca293e96cd2c2cb524f",
-        "org": "Lowe's",
-        "url": "https://oag.ca.gov/system/files/Lowes%205-19-14%20Notice%20Letter_1.pdf"
+        "id": "d065d2b01bd88ac2afb8724382a29c6b8efedd4c",
+        "org": "Audi",
+        "url": "https://haveibeenpwned.com/Breach/Audi"
       },
       {
-        "id": "c9e9ec0d6d815c154b63adfdbe7f659f2ace59be",
-        "org": "Alliance Health Networks, LLC",
-        "url": "https://oag.ca.gov/system/files/B7126_MINOR_PRF_0.PDF"
+        "id": "5bbbd3f4390f346cf96b48323f3e336fdc104d3e",
+        "org": "Betterment",
+        "url": "https://haveibeenpwned.com/Breach/Betterment"
       },
       {
-        "id": "f2f0fc749b71d5387d339114d51afba63f86ac8b",
-        "org": "Solera Holdings, Inc.",
-        "url": "https://agportal-s3bucket.s3.amazonaws.com/databreach/BreachM9698.pdf"
+        "id": "46bb73cffb05f33caee56eabe39221657c615508",
+        "org": "U.S. Department of Energy",
+        "url": "https://therecord.media/several-us-federal-agencies-affected-by-moveit-breach"
       }
     ],
-    "unfetchable": 2
+    "unfetchable": 0
   }
 }

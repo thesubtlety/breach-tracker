@@ -11336,6 +11336,13 @@
 "ransomware": "Unknown",
 "vendor": "WordPress"
 },
+"CVE-2026-120705": {
+"added": "2026-11-27",
+"name": "OSGeo GeoServer XML Injection Vulnerability",
+"product": "GeoServer",
+"ransomware": "Unknown",
+"vendor": "OSGeo"
+},
 "CVE-2026-123039": {
 "added": "2026-11-13",
 "name": "Check Point Multiple Products Incorrect Permission Assignment for Critical Resource Vulnerability",
@@ -11391,6 +11398,13 @@
 "product": "Endpoint Manager Mobile (EPMM)",
 "ransomware": "Unknown",
 "vendor": "Ivanti"
+},
+"CVE-2026-129243": {
+"added": "2026-11-27",
+"name": "OSGeo GeoServer Incorrect Authorization Vulnerability",
+"product": "GeoServer",
+"ransomware": "Unknown",
+"vendor": "OSGeo"
 },
 "CVE-2026-129448": {
 "added": "2026-11-20",
@@ -11491,6 +11505,13 @@
 "product": "MailAssure",
 "ransomware": "Unknown",
 "vendor": "N-able"
+},
+"CVE-2026-136716": {
+"added": "2026-11-27",
+"name": "Drupal Core Improper Check for Unusual or Exceptional Conditions Vulnerability",
+"product": "Core",
+"ransomware": "Unknown",
+"vendor": "Drupal"
 },
 "CVE-2026-15409": {
 "added": "2026-07-14",
@@ -12530,7 +12551,7 @@
 },
 "CVE-2026-8467": {
 "added": null,
-"checked": "2026-10-28",
+"checked": "2026-11-28",
 "name": null,
 "nvd_published": "2026-05-20",
 "product": null,
