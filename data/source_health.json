@@ -1,7 +1,22 @@
 {
-  "run_at": "2026-11-28T15:31:52+00:00",
+  "run_at": "2026-11-29T15:32:31+00:00",
   "health": {
     "counts": {
+      "sec_edgar": 42,
+      "hhs": 71,
+      "maine_ag": 0,
+      "california_ag": 67,
+      "texas_ag": 90,
+      "washington_ag": 11,
+      "vermont_ag": 89,
+      "oregon_doj": 22,
+      "south_carolina": 12,
+      "hibp": 6,
+      "ransomware_live": 100,
+      "rss": 27,
+      "mastodon": 33
+    },
+    "previous_counts": {
       "sec_edgar": 49,
       "hhs": 62,
       "maine_ag": 0,
@@ -16,21 +31,6 @@
       "rss": 23,
       "mastodon": 30
     },
-    "previous_counts": {
-      "sec_edgar": 54,
-      "hhs": 53,
-      "maine_ag": 0,
-      "california_ag": 75,
-      "texas_ag": 109,
-      "washington_ag": 14,
-      "vermont_ag": 99,
-      "oregon_doj": 25,
-      "south_carolina": 15,
-      "hibp": 6,
-      "ransomware_live": 100,
-      "rss": 21,
-      "mastodon": 23
-    },
     "problems": [
       "maine_ag: zero candidates two runs in a row"
     ],
@@ -39,33 +39,28 @@
   "links": {
     "checked": 20,
     "dead": [
-      "https://www.neowin.net/news/tumblr-claimed-that-a-data-breach-affected-a-set-of-users-turns-out-to-be-over-60m",
-      "https://therecord.media/starbucks-bic-morrisons-blue-yonder-supply-chain-attack-ransomware;",
-      "https://www.mypalmbeachpost.com/news/local/update-wellington-data-breach-hit-more-customers-than-first-reported/0HS8cpVZwv1GHz2YpPQTHN/;",
-      "https://securitydiscovery.com/iranian-ride-hailing-app-database-exposure/,https://financialtribune.com/articles/sci-tech/97520/massive-data-leak-hits-ride-hailing-firm-in-iran"
+      "http://www.heraldsun.com/news/blog/state/x265261342/AP-NC-veterans-personal-data-left-in-recycle-bin",
+      "http://healthitsecurity.com/news/79k-patients-affected-by-emory-healthcare-data-breach;",
+      "http://www.wvgazette.com/News/201401280098",
+      "http://www.cyberwarnews.info/2013/07/13/sony-italy-hacked-over-40k-personal-details-leaked/"
     ],
     "dead_rate": 0.2
   },
   "quotes": {
-    "checked": 20,
+    "checked": 19,
     "confirmed": 17,
     "missing": [
       {
-        "id": "d065d2b01bd88ac2afb8724382a29c6b8efedd4c",
-        "org": "Audi",
-        "url": "https://haveibeenpwned.com/Breach/Audi"
+        "id": "51a47d0f8aeb10863b081996b335950e7ffa1475",
+        "org": "Indian Railways",
+        "url": "https://haveibeenpwned.com/Breach/IndianRailways"
       },
       {
-        "id": "5bbbd3f4390f346cf96b48323f3e336fdc104d3e",
-        "org": "Betterment",
-        "url": "https://haveibeenpwned.com/Breach/Betterment"
-      },
-      {
-        "id": "46bb73cffb05f33caee56eabe39221657c615508",
-        "org": "U.S. Department of Energy",
-        "url": "https://therecord.media/several-us-federal-agencies-affected-by-moveit-breach"
+        "id": "7c4e54f1f1007977923c507acb0f9064fe58a275",
+        "org": "Spokane Regional Health District",
+        "url": "https://srhd.org/news/2022/notice-of-release-of-personal-information-due-to-unauthorized-breach-1"
       }
     ],
-    "unfetchable": 0
+    "unfetchable": 1
   }
 }
