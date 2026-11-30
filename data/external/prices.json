@@ -3475,7 +3475,7 @@
 },
 "complete": false,
 "filed": "2026-05-22",
-"ticker": "STLNW",
+"ticker": "DFPH",
 "tried_nasdaq": true
 },
 "8555679ec2205acd062a0fd918d555ffb2401c73": {
@@ -7032,7 +7032,7 @@
 "2026-11-24": 100.16,
 "2026-11-25": 101.18
 },
-"complete": false,
+"complete": true,
 "filed": "2025-11-14",
 "ticker": "LOGI",
 "tried_nasdaq": true
