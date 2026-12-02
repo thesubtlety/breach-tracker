@@ -1,7 +1,22 @@
 {
-  "run_at": "2026-11-30T19:10:27+00:00",
+  "run_at": "2026-12-02T02:20:43+00:00",
   "health": {
     "counts": {
+      "sec_edgar": 44,
+      "hhs": 65,
+      "maine_ag": 0,
+      "california_ag": 66,
+      "texas_ag": 90,
+      "washington_ag": 11,
+      "vermont_ag": 100,
+      "oregon_doj": 31,
+      "south_carolina": 12,
+      "hibp": 7,
+      "ransomware_live": 100,
+      "rss": 20,
+      "mastodon": 25
+    },
+    "previous_counts": {
       "sec_edgar": 41,
       "hhs": 68,
       "maine_ag": 0,
@@ -16,21 +31,6 @@
       "rss": 31,
       "mastodon": 31
     },
-    "previous_counts": {
-      "sec_edgar": 42,
-      "hhs": 71,
-      "maine_ag": 0,
-      "california_ag": 67,
-      "texas_ag": 90,
-      "washington_ag": 11,
-      "vermont_ag": 89,
-      "oregon_doj": 22,
-      "south_carolina": 12,
-      "hibp": 6,
-      "ransomware_live": 100,
-      "rss": 27,
-      "mastodon": 33
-    },
     "problems": [
       "maine_ag: zero candidates two runs in a row"
     ],
@@ -39,16 +39,30 @@
   "links": {
     "checked": 20,
     "dead": [
-      "http://aircargoworld.com/xpo-suing-competitor-yrc-over-theft-of-trade-secrets/",
-      "http://news.softpedia.com/news/Website-of-Egypt-s-Ministry-of-Information-Hacked-and-Defaced-439700.shtml",
-      "http://www.privacydatabreach.com/2016/05/investigation-underway-after-sharp-grossmont-hospital-shared-private-patient-videos-with-third-party/"
+      "http://www.databreaches.net/mercy-iowa-city-and-mercy-clinic-notify-patients-after-alerted-to-malware-by-law-enforcement/",
+      "https://www.cbronline.com/news/nefilim-hackers-publish-oil-firm",
+      "http://news.softpedia.com/news/Website-of-Pirate-Party-of-Germany-Targeted-with-DDOS-Attack-378080.shtml?utm_source=twitterfeed&utm_medium=twitter&utm_campaign=Feed%3A+Delicious%2Fvzriskteam%2Fagenda+%28Delicious%2Fvzriskteam%2Fagenda+%28test%29%29",
+      "https://www.hipaajournal.com/prime-healthcare-data-breach/",
+      "http://www.databreaches.net/smartphone-experts-notifies-customers-of-hack/",
+      "https://www.natlawreview.com/article/singapore-taekwondo-federation-fined-personal-data-protection-commission"
     ],
-    "dead_rate": 0.15
+    "dead_rate": 0.3
   },
   "quotes": {
     "checked": 20,
-    "confirmed": 20,
-    "missing": [],
+    "confirmed": 18,
+    "missing": [
+      {
+        "id": "2dc54f2b33fa10526b95c98c5966e12360ba5c15",
+        "org": "Venezuelan Army",
+        "url": "https://infosec.exchange/@darkwebsonar/117536602566522147"
+      },
+      {
+        "id": "f2683dad0b28538795aece53b9fbb74840c5f99a",
+        "org": "MSI",
+        "url": "https://haveibeenpwned.com/Breach/MSI"
+      }
+    ],
     "unfetchable": 0
   }
 }
