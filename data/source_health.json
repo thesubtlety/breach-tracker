@@ -1,7 +1,22 @@
 {
-  "run_at": "2026-12-03T07:13:28+00:00",
+  "run_at": "2026-12-04T14:54:32+00:00",
   "health": {
     "counts": {
+      "sec_edgar": 35,
+      "hhs": 66,
+      "maine_ag": 0,
+      "california_ag": 70,
+      "texas_ag": 89,
+      "washington_ag": 11,
+      "vermont_ag": 98,
+      "oregon_doj": 32,
+      "south_carolina": 13,
+      "hibp": 9,
+      "ransomware_live": 100,
+      "rss": 23,
+      "mastodon": 32
+    },
+    "previous_counts": {
       "sec_edgar": 40,
       "hhs": 59,
       "maine_ag": 0,
@@ -16,21 +31,6 @@
       "rss": 20,
       "mastodon": 28
     },
-    "previous_counts": {
-      "sec_edgar": 44,
-      "hhs": 65,
-      "maine_ag": 0,
-      "california_ag": 66,
-      "texas_ag": 90,
-      "washington_ag": 11,
-      "vermont_ag": 100,
-      "oregon_doj": 31,
-      "south_carolina": 12,
-      "hibp": 7,
-      "ransomware_live": 100,
-      "rss": 20,
-      "mastodon": 25
-    },
     "problems": [
       "maine_ag: zero candidates two runs in a row"
     ],
@@ -39,21 +39,19 @@
   "links": {
     "checked": 20,
     "dead": [
-      "https://www.databreaches.net/anonymous-leaks-gigabytes-of-data-from-alt-right-web-host-epik/",
-      "http://www.databreaches.net/goldilocks-and-the-3-data-breach-estimates/;"
+      "http://fox5sandiego.com/2014/06/18/hospital-admits-releasing-sensitive-patient-info-by-mistake/#axzz35BzI90rJ;",
+      "https://www.beckershospitalreview.com/cybersecurity/laptops-cell-phone-printer-stolen-from-north-carolina-provider-may-have-exposed-patient-data.html",
+      "http://news.softpedia.com/news/ddos-attack-hits-kickass-torrents-dns-servers-crippled-499019.shtml",
+      "https://www.reuters.com/article/us-hyatt-hotels-cyber/hyatt-hotels-discovers-card-data-breach-at-41-properties-idUSKBN1CH2WP",
+      "http://www.ktvu.com/news/news/crime-law/sheriff-petsmart-worker-provided-thieves-targets/nZ52b/",
+      "http://www.atg.state.vt.us/assets/files/2014%2001%2002%20Edgepark%20ltrt%20Consumer%20re%20Security%20Breach%20.pdf;"
     ],
-    "dead_rate": 0.1
+    "dead_rate": 0.3
   },
   "quotes": {
-    "checked": 19,
-    "confirmed": 18,
-    "missing": [
-      {
-        "id": "11c28de70841dace6c58ae22334111928415e7bd",
-        "org": "Empi, Inc./DJO, LLC",
-        "url": "https://oag.ca.gov/system/files/California%20Notices%20Template%2012.24.14_0.pdf"
-      }
-    ],
-    "unfetchable": 1
+    "checked": 20,
+    "confirmed": 20,
+    "missing": [],
+    "unfetchable": 0
   }
 }
