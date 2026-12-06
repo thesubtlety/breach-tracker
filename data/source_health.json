@@ -1,7 +1,22 @@
 {
-  "run_at": "2026-12-05T15:37:16+00:00",
+  "run_at": "2026-12-06T15:39:01+00:00",
   "health": {
     "counts": {
+      "sec_edgar": 25,
+      "hhs": 65,
+      "maine_ag": 0,
+      "california_ag": 66,
+      "texas_ag": 100,
+      "washington_ag": 9,
+      "vermont_ag": 89,
+      "oregon_doj": 34,
+      "south_carolina": 13,
+      "hibp": 9,
+      "ransomware_live": 100,
+      "rss": 19,
+      "mastodon": 29
+    },
+    "previous_counts": {
       "sec_edgar": 31,
       "hhs": 66,
       "maine_ag": 0,
@@ -16,21 +31,6 @@
       "rss": 20,
       "mastodon": 27
     },
-    "previous_counts": {
-      "sec_edgar": 35,
-      "hhs": 66,
-      "maine_ag": 0,
-      "california_ag": 70,
-      "texas_ag": 89,
-      "washington_ag": 11,
-      "vermont_ag": 98,
-      "oregon_doj": 32,
-      "south_carolina": 13,
-      "hibp": 9,
-      "ransomware_live": 100,
-      "rss": 23,
-      "mastodon": 32
-    },
     "problems": [
       "maine_ag: zero candidates two runs in a row"
     ],
@@ -39,16 +39,21 @@
   "links": {
     "checked": 20,
     "dead": [
-      "http://news.softpedia.com/news/anti-isis-hackers-claim-bbc-ddos-attack-say-it-was-only-a-test-498333.shtml",
-      "http://www.thestar.com/news/gta/2014/10/22/second_hospital_admits_breach_of_mayor_rob_fords_privacy.html#",
-      "http://fox5sandiego.com/2015/07/08/security-breach-at-local-hotels-led-to-unauthorized-charges-on-guests-cards/"
+      "http://www.thestar.com/news/gta/2015/02/12/rob-ford-reacts-to-health-records-snooping.html;",
+      "https://www.zdnet.com/article/city-of-las-vegas-said-it-successfully-avoided-devastating-cyber-attack/,https://www.cbronline.com/cybersecurity/breaches/las-vegas-hacked/",
+      "http://kstp.com/article/stories/s4320873.shtml",
+      "http://www.databreaches.net/university-of-central-oklahoma-discloses-hack-notifying-those-affected/;http://www.uco.edu/technology/cybersecurity/incident-03132014/index.asp",
+      "http://www.databreaches.net/blue-shield-of-california-notifies-some-members-of-exposure-breach-following-software-update/,",
+      "http://www.cbs19.tv/news/local/tyler-isd-leaks-employee-data-after-phishing-attack/419743827",
+      "https://www.hipaajournal.com/four-healthcare-providers-hit-with-ransomware-attacks/",
+      "http://doj.nh.gov/consumer/security-breaches/documents/tiffany-20120321.pdf"
     ],
-    "dead_rate": 0.15
+    "dead_rate": 0.4
   },
   "quotes": {
-    "checked": 20,
-    "confirmed": 20,
+    "checked": 19,
+    "confirmed": 19,
     "missing": [],
-    "unfetchable": 0
+    "unfetchable": 1
   }
 }
