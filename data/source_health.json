@@ -1,7 +1,22 @@
 {
-  "run_at": "2026-12-06T15:39:01+00:00",
+  "run_at": "2026-12-07T19:16:24+00:00",
   "health": {
     "counts": {
+      "sec_edgar": 27,
+      "hhs": 65,
+      "maine_ag": 0,
+      "california_ag": 60,
+      "texas_ag": 92,
+      "washington_ag": 8,
+      "vermont_ag": 82,
+      "oregon_doj": 32,
+      "south_carolina": 11,
+      "hibp": 10,
+      "ransomware_live": 100,
+      "rss": 23,
+      "mastodon": 28
+    },
+    "previous_counts": {
       "sec_edgar": 25,
       "hhs": 65,
       "maine_ag": 0,
@@ -16,21 +31,6 @@
       "rss": 19,
       "mastodon": 29
     },
-    "previous_counts": {
-      "sec_edgar": 31,
-      "hhs": 66,
-      "maine_ag": 0,
-      "california_ag": 69,
-      "texas_ag": 100,
-      "washington_ag": 11,
-      "vermont_ag": 93,
-      "oregon_doj": 34,
-      "south_carolina": 13,
-      "hibp": 9,
-      "ransomware_live": 100,
-      "rss": 20,
-      "mastodon": 27
-    },
     "problems": [
       "maine_ag: zero candidates two runs in a row"
     ],
@@ -39,21 +39,31 @@
   "links": {
     "checked": 20,
     "dead": [
-      "http://www.thestar.com/news/gta/2015/02/12/rob-ford-reacts-to-health-records-snooping.html;",
-      "https://www.zdnet.com/article/city-of-las-vegas-said-it-successfully-avoided-devastating-cyber-attack/,https://www.cbronline.com/cybersecurity/breaches/las-vegas-hacked/",
-      "http://kstp.com/article/stories/s4320873.shtml",
-      "http://www.databreaches.net/university-of-central-oklahoma-discloses-hack-notifying-those-affected/;http://www.uco.edu/technology/cybersecurity/incident-03132014/index.asp",
-      "http://www.databreaches.net/blue-shield-of-california-notifies-some-members-of-exposure-breach-following-software-update/,",
-      "http://www.cbs19.tv/news/local/tyler-isd-leaks-employee-data-after-phishing-attack/419743827",
-      "https://www.hipaajournal.com/four-healthcare-providers-hit-with-ransomware-attacks/",
-      "http://doj.nh.gov/consumer/security-breaches/documents/tiffany-20120321.pdf"
+      "http://doj.nh.gov/consumer/security-breaches/documents/sourcefire-20121115.pdf",
+      "https://www.databreaches.net/computer-stolen-at-the-hall-of-justice-puts-some-at-risk-for-identity-theft/",
+      "http://www.mcall.com/news/nationworld/pennsylvania/mc-nws-pennsylvania-birth-certificate-system-hacked-20180713-story.html",
+      "http://www.pcworld.com/article/249927/microsoft_india_store_a_victim_or_poor_data_security_not_hackers.html;",
+      "http://news.ufl.edu/2013/04/03/potential-identity-theft/",
+      "http://http//www.chad.co.uk/news/health/medical-records-found-by-urban-explorer-at-derelict-former-mansfield-general-hospital-1-5086023",
+      "http://www.pe.com/articles/health-757916-computer-information.html"
     ],
-    "dead_rate": 0.4
+    "dead_rate": 0.35
   },
   "quotes": {
-    "checked": 19,
-    "confirmed": 19,
-    "missing": [],
-    "unfetchable": 1
+    "checked": 20,
+    "confirmed": 18,
+    "missing": [
+      {
+        "id": "a1d9d15cfe525c3ffb0ff303db778c196a4f2ae6",
+        "org": "Verifications.io",
+        "url": "https://haveibeenpwned.com/Breach/VerificationsIO"
+      },
+      {
+        "id": "8d992265f58628aef2eb543f3db9cb71ea829016",
+        "org": "Bank99",
+        "url": "https://kurier.at/wirtschaft/hackerangriff-auf-dienstleister-datenleck-auch-bei-der-bank99/402526051"
+      }
+    ],
+    "unfetchable": 0
   }
 }
