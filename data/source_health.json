@@ -1,7 +1,22 @@
 {
-  "run_at": "2026-12-07T19:16:24+00:00",
+  "run_at": "2026-12-08T18:23:09+00:00",
   "health": {
     "counts": {
+      "sec_edgar": 28,
+      "hhs": 64,
+      "maine_ag": 0,
+      "california_ag": 66,
+      "texas_ag": 92,
+      "washington_ag": 8,
+      "vermont_ag": 89,
+      "oregon_doj": 34,
+      "south_carolina": 11,
+      "hibp": 10,
+      "ransomware_live": 100,
+      "rss": 24,
+      "mastodon": 31
+    },
+    "previous_counts": {
       "sec_edgar": 27,
       "hhs": 65,
       "maine_ag": 0,
@@ -16,21 +31,6 @@
       "rss": 23,
       "mastodon": 28
     },
-    "previous_counts": {
-      "sec_edgar": 25,
-      "hhs": 65,
-      "maine_ag": 0,
-      "california_ag": 66,
-      "texas_ag": 100,
-      "washington_ag": 9,
-      "vermont_ag": 89,
-      "oregon_doj": 34,
-      "south_carolina": 13,
-      "hibp": 9,
-      "ransomware_live": 100,
-      "rss": 19,
-      "mastodon": 29
-    },
     "problems": [
       "maine_ag: zero candidates two runs in a row"
     ],
@@ -39,15 +39,10 @@
   "links": {
     "checked": 20,
     "dead": [
-      "http://doj.nh.gov/consumer/security-breaches/documents/sourcefire-20121115.pdf",
-      "https://www.databreaches.net/computer-stolen-at-the-hall-of-justice-puts-some-at-risk-for-identity-theft/",
-      "http://www.mcall.com/news/nationworld/pennsylvania/mc-nws-pennsylvania-birth-certificate-system-hacked-20180713-story.html",
-      "http://www.pcworld.com/article/249927/microsoft_india_store_a_victim_or_poor_data_security_not_hackers.html;",
-      "http://news.ufl.edu/2013/04/03/potential-identity-theft/",
-      "http://http//www.chad.co.uk/news/health/medical-records-found-by-urban-explorer-at-derelict-former-mansfield-general-hospital-1-5086023",
-      "http://www.pe.com/articles/health-757916-computer-information.html"
+      "http://news.softpedia.com/news/Russian-Hackers-Reportedly-Stole-Personal-Details-of-54-Million-Turkish-Citizens-409633.shtml",
+      "http://portlandtribune.com/pt/9-news/253880-123802-advantage-dental-says-patient-records-were-breached"
     ],
-    "dead_rate": 0.35
+    "dead_rate": 0.1
   },
   "quotes": {
     "checked": 20,
@@ -59,9 +54,9 @@
         "url": "https://haveibeenpwned.com/Breach/VerificationsIO"
       },
       {
-        "id": "8d992265f58628aef2eb543f3db9cb71ea829016",
-        "org": "Bank99",
-        "url": "https://kurier.at/wirtschaft/hackerangriff-auf-dienstleister-datenleck-auch-bei-der-bank99/402526051"
+        "id": "4a9baa266a544d42b999c701e53df35a25bd449c",
+        "org": "The Medical College of Wisconsin, Inc.",
+        "url": "https://agportal-s3bucket.s3.amazonaws.com/databreach/BreachM9751.pdf"
       }
     ],
     "unfetchable": 0
