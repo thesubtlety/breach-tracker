@@ -1,7 +1,22 @@
 {
-  "run_at": "2026-12-09T20:54:18+00:00",
+  "run_at": "2026-12-10T22:37:31+00:00",
   "health": {
     "counts": {
+      "sec_edgar": 27,
+      "hhs": 56,
+      "maine_ag": 0,
+      "california_ag": 64,
+      "texas_ag": 100,
+      "washington_ag": 14,
+      "vermont_ag": 94,
+      "oregon_doj": 33,
+      "south_carolina": 10,
+      "hibp": 11,
+      "ransomware_live": 100,
+      "rss": 13,
+      "mastodon": 19
+    },
+    "previous_counts": {
       "sec_edgar": 30,
       "hhs": 57,
       "maine_ag": 0,
@@ -16,21 +31,6 @@
       "rss": 16,
       "mastodon": 30
     },
-    "previous_counts": {
-      "sec_edgar": 28,
-      "hhs": 64,
-      "maine_ag": 0,
-      "california_ag": 66,
-      "texas_ag": 92,
-      "washington_ag": 8,
-      "vermont_ag": 89,
-      "oregon_doj": 34,
-      "south_carolina": 11,
-      "hibp": 10,
-      "ransomware_live": 100,
-      "rss": 24,
-      "mastodon": 31
-    },
     "problems": [
       "maine_ag: zero candidates two runs in a row"
     ],
@@ -39,27 +39,25 @@
   "links": {
     "checked": 20,
     "dead": [
-      "http://news.softpedia.com/news/Two-Websites-of-Turkey-s-Ministry-of-Food-Agriculture-and-Livestock-Hacked-381525.shtml",
-      "http://www.press-citizen.com/article/20131212/NEWS01/312120032/Phishing-scam-UI-results-stolen-personal-info-money?gcheck=1",
-      "http://news.softpedia.com/news/irish-national-lottery-shut-down-via-ddos-attack-right-before-big-draw-499381.shtml",
-      "https://www.theregister.com/2025/11/11/hitachiowned_globallogic_admits_data_stolen/;",
-      "https://oag.ca.gov/ecrime/databreach/reports/sb24-66237"
+      "http://healthitsecurity.com/2013/09/05/patient-files-privacy-breach-suit-v-torrance-memorial-medical-center/",
+      "http://www.thedailyjournal.com/article/20131226/NEWS01/312250049/Police-Computer-patient-info-stolen?nclick_check=1",
+      "https://www.databreaches.net/quest-records-llc-breach-linked-to-thedarkoverlord-hacks-more-entities-investigate-if-theyve-been-hacked/"
     ],
-    "dead_rate": 0.25
+    "dead_rate": 0.15
   },
   "quotes": {
     "checked": 20,
     "confirmed": 18,
     "missing": [
       {
-        "id": "99843aeb7a024e6324d8d16e0449b642dc4c4075",
-        "org": "Task Bar Hero",
-        "url": "https://infosec.exchange/@thecybersecguru/117603034007373048"
+        "id": "5bbbd3f4390f346cf96b48323f3e336fdc104d3e",
+        "org": "Betterment",
+        "url": "https://haveibeenpwned.com/Breach/Betterment"
       },
       {
-        "id": "da7ebe1d98a2296a92a62498947656aa1aa1426a",
-        "org": "Methodist Hospital of Southern California",
-        "url": "https://oag.ca.gov/system/files/Patient%20Letter%20%28DWT%20final%2010.20.2020%29.pdf"
+        "id": "bc439a7d360c6a24346a627b4bf380dcd322a1ca",
+        "org": "Unknown organization",
+        "url": "https://haveibeenpwned.com/Breach/ElasticsearchSalesLeads"
       }
     ],
     "unfetchable": 0
