@@ -589,7 +589,7 @@
 },
 "CVE-2012-5385": {
 "added": null,
-"checked": "2026-11-10",
+"checked": "2026-12-11",
 "name": null,
 "nvd_published": "2012-10-11",
 "product": "webcalendar",
@@ -1767,7 +1767,7 @@
 },
 "CVE-2016-6483": {
 "added": null,
-"checked": "2026-11-10",
+"checked": "2026-12-11",
 "name": null,
 "nvd_published": "2016-09-02",
 "product": "vbulletin",
@@ -11140,6 +11140,13 @@
 "ransomware": "Unknown",
 "vendor": "Palo Alto Networks"
 },
+"CVE-2026-0342": {
+"added": "2026-12-10",
+"name": "Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability",
+"product": "PAN-OS",
+"ransomware": "Unknown",
+"vendor": "Palo Alto Networks"
+},
 "CVE-2026-0770": {
 "added": "2026-07-21",
 "name": "Langflow Inclusion of Functionality from Untrusted Control Sphere Vulnerability",
@@ -11216,6 +11223,13 @@
 "product": "Sentry",
 "ransomware": "Unknown",
 "vendor": "Ivanti"
+},
+"CVE-2026-105519": {
+"added": "2026-12-10",
+"name": "Microsoft Windows Improper Resolution of Path Equivalence Vulnerability",
+"product": "Windows",
+"ransomware": "Unknown",
+"vendor": "Microsoft"
 },
 "CVE-2026-106931": {
 "added": "2026-10-20",
@@ -11378,6 +11392,13 @@
 "ransomware": "Unknown",
 "vendor": "Microsoft"
 },
+"CVE-2026-125160": {
+"added": "2026-11-30",
+"name": "TYPO3 CMS Information Disclosure Vulnerability",
+"product": "TYPO3 CMS",
+"ransomware": "Unknown",
+"vendor": "TYPO3"
+},
 "CVE-2026-125350": {
 "added": "2026-11-10",
 "name": "Google Chromium Use-After-Free Vulnerability",
@@ -11421,6 +11442,13 @@
 "product": null,
 "ransomware": null,
 "vendor": null
+},
+"CVE-2026-131530": {
+"added": "2026-12-09",
+"name": "Cisco Secure Email Gateway Improper Neutralization of Directives in Dynamically Evaluated Code Vulnerability",
+"product": "Secure Email Gateway",
+"ransomware": "Unknown",
+"vendor": "Cisco"
 },
 "CVE-2026-131914": {
 "added": "2026-11-24",
@@ -11512,6 +11540,62 @@
 "product": "Core",
 "ransomware": "Unknown",
 "vendor": "Drupal"
+},
+"CVE-2026-136858": {
+"added": "2026-12-10",
+"name": "JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability",
+"product": "TeamCity",
+"ransomware": "Unknown",
+"vendor": "JetBrains"
+},
+"CVE-2026-139934": {
+"added": "2026-12-04",
+"name": "Microsoft Azure API Management Incorrect Authorization Vulnerability",
+"product": "Azure API Management (APIM)",
+"ransomware": "Unknown",
+"vendor": "Microsoft"
+},
+"CVE-2026-140097": {
+"added": "2026-12-11",
+"name": "Vite Improper Encoding or Escaping of Output Vulnerability",
+"product": "Vite",
+"ransomware": "Unknown",
+"vendor": "Vite"
+},
+"CVE-2026-142748": {
+"added": "2026-12-09",
+"name": "Microsoft .NET Framework Code Injection Vulnerability",
+"product": ".NET Framework",
+"ransomware": "Known",
+"vendor": "Microsoft"
+},
+"CVE-2026-144435": {
+"added": "2026-12-09",
+"name": "F5 AI Guardrails and Red Team Server-Side Request Forgery Vulnerability",
+"product": "AI Guardrails and Red Team",
+"ransomware": "Unknown",
+"vendor": "F5"
+},
+"CVE-2026-145693": {
+"added": "2026-12-07",
+"name": "Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability",
+"product": "Exchange Server",
+"ransomware": "Unknown",
+"vendor": "Microsoft"
+},
+"CVE-2026-145717": {
+"added": "2026-12-09",
+"name": "F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') Vulnerability",
+"product": "BIG-IP APM",
+"ransomware": "Unknown",
+"vendor": "F5"
+},
+"CVE-2026-147577": {
+"added": "2026-12-10",
+"name": "Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability",
+"product": "FortiAnalyzer and FortiManager",
+"ransomware": "Unknown",
+"vendor": "Fortinet"
 },
 "CVE-2026-15409": {
 "added": "2026-07-14",
@@ -11806,6 +11890,13 @@
 "product": "SmarterMail",
 "ransomware": "Known",
 "vendor": "SmarterTools"
+},
+"CVE-2026-23871": {
+"added": "2026-12-09",
+"name": "Meta Platforms WhatsApp Improper Input Validation Vulnerability",
+"product": "WhatsApp",
+"ransomware": "Unknown",
+"vendor": "Meta Platforms"
 },
 "CVE-2026-24061": {
 "added": "2026-01-26",
@@ -12206,6 +12297,13 @@
 "ransomware": "Unknown",
 "vendor": "Google"
 },
+"CVE-2026-52910": {
+"added": "2026-12-09",
+"name": "Linux Kernel BPF Reuseport Race Condition Vulnerability",
+"product": "Kernel",
+"ransomware": "Unknown",
+"vendor": "Linux"
+},
 "CVE-2026-53266": {
 "added": "2026-09-18",
 "name": "Linux Kernel Out-of-Bounds Write Vulnerability",
@@ -12318,6 +12416,13 @@
 "ransomware": "Unknown",
 "vendor": "WordPress"
 },
+"CVE-2026-61500": {
+"added": "2026-11-30",
+"name": "Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability",
+"product": "HTTP File Server (HFS)",
+"ransomware": "Unknown",
+"vendor": "Rejetto"
+},
 "CVE-2026-63030": {
 "added": "2026-07-21",
 "name": "WordPress Core Interpretation Conflict Vulnerability",
@@ -12420,7 +12525,7 @@
 "added": "2026-08-11",
 "name": "Metabase SQL Injection Vulnerability",
 "product": "Metabase",
-"ransomware": "Unknown",
+"ransomware": "Known",
 "vendor": "Metabase"
 },
 "CVE-2026-73570": {
@@ -12485,6 +12590,20 @@
 "product": "Secure Email Gateway",
 "ransomware": "Unknown",
 "vendor": "Cisco"
+},
+"CVE-2026-80325": {
+"added": "2026-12-04",
+"name": "Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability",
+"product": "PingIDM",
+"ransomware": "Unknown",
+"vendor": "Ping Identity"
+},
+"CVE-2026-80326": {
+"added": "2026-12-04",
+"name": "Ping Identity PingIDM Improper Preservation of Permissions Vulnerability",
+"product": "PingIDM",
+"ransomware": "Unknown",
+"vendor": "Ping Identity"
 },
 "CVE-2026-8037": {
 "added": "2026-08-07",
@@ -12625,6 +12744,13 @@
 "added": "2026-09-16",
 "name": "Acronis Backup Incorrect Default Permissions Vulnerability",
 "product": "Backup",
+"ransomware": "Unknown",
+"vendor": "Acronis"
+},
+"CVE-2026-87887": {
+"added": "2026-12-03",
+"name": "Acronis Acronis Backup Incorrect Authorization Vulnerability",
+"product": "Acronis Backup",
 "ransomware": "Unknown",
 "vendor": "Acronis"
 },
