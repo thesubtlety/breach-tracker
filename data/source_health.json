@@ -1,7 +1,22 @@
 {
-  "run_at": "2026-12-12T22:07:42+00:00",
+  "run_at": "2026-12-13T21:29:14+00:00",
   "health": {
     "counts": {
+      "sec_edgar": 26,
+      "hhs": 108,
+      "maine_ag": 0,
+      "california_ag": 67,
+      "texas_ag": 98,
+      "washington_ag": 11,
+      "vermont_ag": 84,
+      "oregon_doj": 30,
+      "south_carolina": 11,
+      "hibp": 10,
+      "ransomware_live": 100,
+      "rss": 19,
+      "mastodon": 29
+    },
+    "previous_counts": {
       "sec_edgar": 28,
       "hhs": 109,
       "maine_ag": 0,
@@ -16,21 +31,6 @@
       "rss": 20,
       "mastodon": 26
     },
-    "previous_counts": {
-      "sec_edgar": 28,
-      "hhs": 109,
-      "maine_ag": 0,
-      "california_ag": 69,
-      "texas_ag": 98,
-      "washington_ag": 13,
-      "vermont_ag": 95,
-      "oregon_doj": 32,
-      "south_carolina": 12,
-      "hibp": 11,
-      "ransomware_live": 100,
-      "rss": 20,
-      "mastodon": 21
-    },
     "problems": [
       "maine_ag: zero candidates two runs in a row"
     ],
@@ -39,10 +39,10 @@
   "links": {
     "checked": 20,
     "dead": [
-      "https://www.databreaches.net/denton-heart-group-notifies-patients-stolen-hard-drive-held-7-years-worth-of-piiphi/",
-      "http://vcdb.org/pdf/va-security-may-2014.pdf",
-      "http://www.phiprivacy.net/medical-university-of-south-carolina-notifies-patients-of-breach-at-credit-card-processing-vendor/",
-      "http://www.oag.state.md.us/idtheft/Breach%20Notices/itu-235004.pdf"
+      "https://deutsch.radio.cz/websites-des-tschechischen-innenministeriums-und-der-polizei-von-hackern-8797994",
+      "http://www.charitypeople.co.uk/news-Charity_jobs_at_risk_following_laptop_theft-801301617.aspx",
+      "http://www.rbj.net/article.asp?aID=197667",
+      "http://www.hipaajournal.com/virtua-medical-group-vendor-error-puts-patient-data-in-search-engines-3364/"
     ],
     "dead_rate": 0.2
   },
@@ -51,9 +51,9 @@
     "confirmed": 19,
     "missing": [
       {
-        "id": "9c1c99d1b959add84e16dd0f236500d91d2f1abc",
-        "org": "Swedish Health Services",
-        "url": "https://agportal-s3bucket.s3.amazonaws.com/databreach/BreachM10554.pdf"
+        "id": "22b23015474b0ab483335c95afc40f72c1191a30",
+        "org": "Double Counter",
+        "url": "https://haveibeenpwned.com/Breach/DoubleCounter"
       }
     ],
     "unfetchable": 0
