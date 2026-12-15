@@ -8030,7 +8030,7 @@
 },
 "CVE-2023-3462": {
 "added": null,
-"checked": "2026-11-13",
+"checked": "2026-12-15",
 "name": null,
 "nvd_published": "2023-07-31",
 "product": "vault",
@@ -11582,6 +11582,15 @@
 "product": "Exchange Server",
 "ransomware": "Unknown",
 "vendor": "Microsoft"
+},
+"CVE-2026-145705": {
+"added": null,
+"checked": "2026-12-15",
+"name": null,
+"nvd_published": "2026-12-08",
+"product": null,
+"ransomware": null,
+"vendor": null
 },
 "CVE-2026-145717": {
 "added": "2026-12-09",

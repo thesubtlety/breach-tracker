@@ -1,7 +1,22 @@
 {
-  "run_at": "2026-12-13T21:29:14+00:00",
+  "run_at": "2026-12-15T01:36:32+00:00",
   "health": {
     "counts": {
+      "sec_edgar": 30,
+      "hhs": 98,
+      "maine_ag": 0,
+      "california_ag": 63,
+      "texas_ag": 87,
+      "washington_ag": 8,
+      "vermont_ag": 81,
+      "oregon_doj": 23,
+      "south_carolina": 7,
+      "hibp": 10,
+      "ransomware_live": 100,
+      "rss": 25,
+      "mastodon": 31
+    },
+    "previous_counts": {
       "sec_edgar": 26,
       "hhs": 108,
       "maine_ag": 0,
@@ -16,21 +31,6 @@
       "rss": 19,
       "mastodon": 29
     },
-    "previous_counts": {
-      "sec_edgar": 28,
-      "hhs": 109,
-      "maine_ag": 0,
-      "california_ag": 69,
-      "texas_ag": 98,
-      "washington_ag": 12,
-      "vermont_ag": 91,
-      "oregon_doj": 31,
-      "south_carolina": 11,
-      "hibp": 10,
-      "ransomware_live": 100,
-      "rss": 20,
-      "mastodon": 26
-    },
     "problems": [
       "maine_ag: zero candidates two runs in a row"
     ],
@@ -39,23 +39,18 @@
   "links": {
     "checked": 20,
     "dead": [
-      "https://deutsch.radio.cz/websites-des-tschechischen-innenministeriums-und-der-polizei-von-hackern-8797994",
-      "http://www.charitypeople.co.uk/news-Charity_jobs_at_risk_following_laptop_theft-801301617.aspx",
-      "http://www.rbj.net/article.asp?aID=197667",
-      "http://www.hipaajournal.com/virtua-medical-group-vendor-error-puts-patient-data-in-search-engines-3364/"
+      "http://host.madison.com/wsj/news/local/courts/men-plead-guilty-to-thefts-related-to-gas-pump-skimmers/article_6a6c4cca-520d-57a5-9d0f-bae59a29f969.html",
+      "http://doj.nh.gov/consumer/security-breaches/documents/yurman-20120207.pdf",
+      "https://www.infosecurity-magazine.com/news/travel-site-exposed-37m-records/,https://indianexpress.com/article/technology/tech-news-technology/7-lakh-railyatri-user-data-leaked-personal-payment-details-6570326/",
+      "http://www.hipaajournal.com/holston-valley-medical-center-hipaa-breach-5446/",
+      "http://ukhealthcare.uky.edu/one_default.aspx?id=22974"
     ],
-    "dead_rate": 0.2
+    "dead_rate": 0.25
   },
   "quotes": {
     "checked": 20,
-    "confirmed": 19,
-    "missing": [
-      {
-        "id": "22b23015474b0ab483335c95afc40f72c1191a30",
-        "org": "Double Counter",
-        "url": "https://haveibeenpwned.com/Breach/DoubleCounter"
-      }
-    ],
+    "confirmed": 20,
+    "missing": [],
     "unfetchable": 0
   }
 }
