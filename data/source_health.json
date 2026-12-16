@@ -1,7 +1,22 @@
 {
-  "run_at": "2026-12-15T01:36:32+00:00",
+  "run_at": "2026-12-16T02:21:29+00:00",
   "health": {
     "counts": {
+      "sec_edgar": 31,
+      "hhs": 101,
+      "maine_ag": 0,
+      "california_ag": 68,
+      "texas_ag": 97,
+      "washington_ag": 8,
+      "vermont_ag": 84,
+      "oregon_doj": 23,
+      "south_carolina": 7,
+      "hibp": 10,
+      "ransomware_live": 100,
+      "rss": 23,
+      "mastodon": 22
+    },
+    "previous_counts": {
       "sec_edgar": 30,
       "hhs": 98,
       "maine_ag": 0,
@@ -16,21 +31,6 @@
       "rss": 25,
       "mastodon": 31
     },
-    "previous_counts": {
-      "sec_edgar": 26,
-      "hhs": 108,
-      "maine_ag": 0,
-      "california_ag": 67,
-      "texas_ag": 98,
-      "washington_ag": 11,
-      "vermont_ag": 84,
-      "oregon_doj": 30,
-      "south_carolina": 11,
-      "hibp": 10,
-      "ransomware_live": 100,
-      "rss": 19,
-      "mastodon": 29
-    },
     "problems": [
       "maine_ag: zero candidates two runs in a row"
     ],
@@ -39,18 +39,27 @@
   "links": {
     "checked": 20,
     "dead": [
-      "http://host.madison.com/wsj/news/local/courts/men-plead-guilty-to-thefts-related-to-gas-pump-skimmers/article_6a6c4cca-520d-57a5-9d0f-bae59a29f969.html",
-      "http://doj.nh.gov/consumer/security-breaches/documents/yurman-20120207.pdf",
-      "https://www.infosecurity-magazine.com/news/travel-site-exposed-37m-records/,https://indianexpress.com/article/technology/tech-news-technology/7-lakh-railyatri-user-data-leaked-personal-payment-details-6570326/",
-      "http://www.hipaajournal.com/holston-valley-medical-center-hipaa-breach-5446/",
-      "http://ukhealthcare.uky.edu/one_default.aspx?id=22974"
+      "http://www.star-telegram.com/2013/07/11/4997021/fort-worths-harris-hospital-says.html,",
+      "http://news.softpedia.com/news/Tom-Sawyer-Software-Allegedly-Hacked-Details-of-60-000-Accounts-Leaked-388901.shtml",
+      "https://www3.nhk.or.jp/nhkworld/en/news/20190329_38/;"
     ],
-    "dead_rate": 0.25
+    "dead_rate": 0.15
   },
   "quotes": {
-    "checked": 20,
-    "confirmed": 20,
-    "missing": [],
-    "unfetchable": 0
+    "checked": 19,
+    "confirmed": 17,
+    "missing": [
+      {
+        "id": "84f88e8db70a2506ba90064b49ee13a519ceaeea",
+        "org": "Icon Cancer Centre",
+        "url": "https://www.cyberdaily.au/security/14285-exclusive-australian-patient-data-compromised-in-icon-cancer-centre-hack"
+      },
+      {
+        "id": "f16ee56f6266c8f45c683cb328e92592300bf14d",
+        "org": "Stripchat",
+        "url": "https://haveibeenpwned.com/Breach/Stripchat"
+      }
+    ],
+    "unfetchable": 1
   }
 }
