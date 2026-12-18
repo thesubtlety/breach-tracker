@@ -1,7 +1,22 @@
 {
-  "run_at": "2026-12-17T13:02:27+00:00",
+  "run_at": "2026-12-18T12:48:19+00:00",
   "health": {
     "counts": {
+      "sec_edgar": 27,
+      "hhs": 102,
+      "maine_ag": 0,
+      "california_ag": 68,
+      "texas_ag": 82,
+      "washington_ag": 8,
+      "vermont_ag": 86,
+      "oregon_doj": 18,
+      "south_carolina": 16,
+      "hibp": 10,
+      "ransomware_live": 100,
+      "rss": 22,
+      "mastodon": 25
+    },
+    "previous_counts": {
       "sec_edgar": 28,
       "hhs": 103,
       "maine_ag": 0,
@@ -16,21 +31,6 @@
       "rss": 24,
       "mastodon": 28
     },
-    "previous_counts": {
-      "sec_edgar": 33,
-      "hhs": 104,
-      "maine_ag": 0,
-      "california_ag": 68,
-      "texas_ag": 97,
-      "washington_ag": 8,
-      "vermont_ag": 86,
-      "oregon_doj": 23,
-      "south_carolina": 15,
-      "hibp": 10,
-      "ransomware_live": 100,
-      "rss": 23,
-      "mastodon": 31
-    },
     "problems": [
       "maine_ag: zero candidates two runs in a row"
     ],
@@ -39,31 +39,23 @@
   "links": {
     "checked": 20,
     "dead": [
-      "http://www.krtv.com/story/30700099/missoula-schools-data-breach-included-info-on-family-abuse-developmental-disabilities-disciplinary-actions;",
-      "https://www.databreaches.net/unitypoint-warns-1-4-million-patients-their-information-might-have-been-breached-by-email-hackers/;",
-      "http://www.metro.us/new-york/photos-police-seek-two-separate-atm-skimming-duos/zsJpas---rHuaD73W5lrg/",
-      "https://oag.ca.gov/system/files/Washington%20Gastroenterology%20-%20Sample%20Notice.pdf",
-      "http://www.zdnet.com/cn/new-york-times-breached-by-chinese-hackers-over-four-months-7000010604/,http://www.nytimes.com/2013/01/31/technology/chinese-hackers-infiltrate-new-york-times-computers.html?hp&_r=1&",
-      "http://www.oag.state.md.us/idtheft/Breach%20Notices/ITU-215180.pdf",
-      "http://healthitsecurity.com/news/beebe-healthcare-suffers-breach-through-contracted-employee"
+      "https://www.databreaches.net/noble-house-hotels-resorts-notifies-guests-of-payment-card-breaches-at-teton-mountain-lodge-spa-and-hotel-terra/",
+      "http://www.grantmcgregor.co.uk/2015/carphone-warehouse/",
+      "http://vcdb.org/pdf/va-security-may-2014.pdf",
+      "https://www.privacyrights.org/node/56654"
     ],
-    "dead_rate": 0.35
+    "dead_rate": 0.2
   },
   "quotes": {
-    "checked": 20,
-    "confirmed": 18,
+    "checked": 18,
+    "confirmed": 17,
     "missing": [
       {
-        "id": "b6b5934f1e34a00ad711409a9ae912ef3f0b3ae1",
-        "org": "Tradier Brokerage Inc.",
-        "url": "https://oag.ca.gov/system/files/Data%20Subject%20Notification%20and%20Attachement.pdf"
-      },
-      {
-        "id": "45f8207bf9e73004de29b36b5e7d02c40a795d16",
-        "org": "Dynamic Networks",
-        "url": "https://therecord.media/lockbit-ransomware-group-attacks-ohio-towns-court-police-department-and-more/"
+        "id": "ceb6e782e0c23a51e0f2bfd58d5595ebcb7469c7",
+        "org": "PAYCO",
+        "url": "https://infosec.exchange/@DailyCyberSecurity/117755706912475363"
       }
     ],
-    "unfetchable": 0
+    "unfetchable": 2
   }
 }
