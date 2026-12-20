@@ -1,7 +1,22 @@
 {
-  "run_at": "2026-12-19T12:04:10+00:00",
+  "run_at": "2026-12-20T12:10:20+00:00",
   "health": {
     "counts": {
+      "sec_edgar": 27,
+      "hhs": 106,
+      "maine_ag": 0,
+      "california_ag": 77,
+      "texas_ag": 98,
+      "washington_ag": 7,
+      "vermont_ag": 87,
+      "oregon_doj": 36,
+      "south_carolina": 16,
+      "hibp": 11,
+      "ransomware_live": 100,
+      "rss": 20,
+      "mastodon": 21
+    },
+    "previous_counts": {
       "sec_edgar": 27,
       "hhs": 108,
       "maine_ag": 0,
@@ -16,21 +31,6 @@
       "rss": 22,
       "mastodon": 27
     },
-    "previous_counts": {
-      "sec_edgar": 27,
-      "hhs": 102,
-      "maine_ag": 0,
-      "california_ag": 68,
-      "texas_ag": 82,
-      "washington_ag": 8,
-      "vermont_ag": 86,
-      "oregon_doj": 18,
-      "south_carolina": 16,
-      "hibp": 10,
-      "ransomware_live": 100,
-      "rss": 22,
-      "mastodon": 25
-    },
     "problems": [
       "maine_ag: zero candidates two runs in a row"
     ],
@@ -39,32 +39,18 @@
   "links": {
     "checked": 20,
     "dead": [
-      "http://louisianarecord.com/stories/510654428-brand-services-seeks-restraining-order-against-former-employee",
-      "https://oag.ca.gov/system/files/Lyon%20Real%20Estate.pdf",
-      "https://www.databreaches.net/glassdoor-email-gaffe-exposers-users-email-addresses/"
+      "https://www.privacyrights.org/node/53393",
+      "http://tbo.com/news/crime/tampa-teenager-charged-in-fraudulent-visa-card-scheme-b82494525z1",
+      "http://news.softpedia.com/news/Hasbro-s-Website-Hacked-Abused-for-Malware-Distribution-420884.shtml",
+      "http://www.trinidadexpress.com/20160104/news/once-you-used-affected-machines-you-are-at-risk",
+      "https://www.huntress.com/blog/rapid-response-kaseya-vsa-mass-msp-ransomware-incident;"
     ],
-    "dead_rate": 0.15
+    "dead_rate": 0.25
   },
   "quotes": {
-    "checked": 19,
-    "confirmed": 16,
-    "missing": [
-      {
-        "id": "b467051d05edac36757be428230ec15ca73733b5",
-        "org": "Fireworks AI",
-        "url": "https://infosec.exchange/@cyberworldops/117591108215338068"
-      },
-      {
-        "id": "17bd3dc56bade2f708c1e4c13c4ff056da403b5a",
-        "org": "Baydoner",
-        "url": "https://infosec.exchange/@darkwebsonar/117517474301281612"
-      },
-      {
-        "id": "217a919031cbd02b15e0d4851e2d9231484370d1",
-        "org": "Pegasus Airlines",
-        "url": "https://portswigger.net/daily-swig/turkish-flight-operator-pegasus-airlines-suffers-data-breach"
-      }
-    ],
-    "unfetchable": 1
+    "checked": 20,
+    "confirmed": 20,
+    "missing": [],
+    "unfetchable": 0
   }
 }
