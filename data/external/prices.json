@@ -1270,6 +1270,14 @@
 "filed": "2025-06-27",
 "ticker": "ALK"
 },
+"275c234a57e83bd1ae145ee92ba3b3787aaf48bb": {
+"cik": 1535929,
+"closes": {},
+"complete": false,
+"filed": "2026-12-21",
+"ticker": "VOYA-PB",
+"tried_nasdaq": true
+},
 "2778e7fa4d930fa0f72a6d1444da8e2b74810884": {
 "cik": 103379,
 "closes": {

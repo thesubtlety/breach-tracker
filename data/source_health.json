@@ -1,7 +1,22 @@
 {
-  "run_at": "2026-12-20T12:10:20+00:00",
+  "run_at": "2026-12-21T15:09:53+00:00",
   "health": {
     "counts": {
+      "sec_edgar": 27,
+      "hhs": 105,
+      "maine_ag": 0,
+      "california_ag": 74,
+      "texas_ag": 96,
+      "washington_ag": 7,
+      "vermont_ag": 89,
+      "oregon_doj": 35,
+      "south_carolina": 15,
+      "hibp": 9,
+      "ransomware_live": 100,
+      "rss": 21,
+      "mastodon": 22
+    },
+    "previous_counts": {
       "sec_edgar": 27,
       "hhs": 106,
       "maine_ag": 0,
@@ -16,21 +31,6 @@
       "rss": 20,
       "mastodon": 21
     },
-    "previous_counts": {
-      "sec_edgar": 27,
-      "hhs": 108,
-      "maine_ag": 0,
-      "california_ag": 78,
-      "texas_ag": 102,
-      "washington_ag": 7,
-      "vermont_ag": 89,
-      "oregon_doj": 37,
-      "south_carolina": 16,
-      "hibp": 10,
-      "ransomware_live": 100,
-      "rss": 22,
-      "mastodon": 27
-    },
     "problems": [
       "maine_ag: zero candidates two runs in a row"
     ],
@@ -39,18 +39,29 @@
   "links": {
     "checked": 20,
     "dead": [
-      "https://www.privacyrights.org/node/53393",
-      "http://tbo.com/news/crime/tampa-teenager-charged-in-fraudulent-visa-card-scheme-b82494525z1",
-      "http://news.softpedia.com/news/Hasbro-s-Website-Hacked-Abused-for-Malware-Distribution-420884.shtml",
-      "http://www.trinidadexpress.com/20160104/news/once-you-used-affected-machines-you-are-at-risk",
-      "https://www.huntress.com/blog/rapid-response-kaseya-vsa-mass-msp-ransomware-incident;"
+      "http://healthitsecurity.com/news/physical-therapy-facility-reports-data-security-incident",
+      "https://topclassactions.com/lawsuit-settlements/lawsuit-news/volvo-group-discloses-data-breach-after-hr-supplier-attack/;",
+      "https://databreaches.net/2026/10/20/attorney-general-tong-announces-625000-settlement-with-frontier-over-data-breach/",
+      "http://healthitsecurity.com/2013/06/18/ark-va-experiences-1100-patient-health-data-breach/",
+      "http://www.dothaneagle.com/news/crime_court/article_5de3944c-f3e2-11e2-b14c-001a4bcf6878.html"
     ],
     "dead_rate": 0.25
   },
   "quotes": {
     "checked": 20,
-    "confirmed": 20,
-    "missing": [],
+    "confirmed": 18,
+    "missing": [
+      {
+        "id": "d1c91cf60c63bb97c21c5114b691a17ffef4c69f",
+        "org": "Longwood Management Corporation",
+        "url": "https://oag.ca.gov/system/files/Longwood%20Notice%20Template_0.PDF"
+      },
+      {
+        "id": "9d3f0fe47c1192c9d0491b8855cf808e05ec8dec",
+        "org": "Sutter Medical Foundation",
+        "url": "https://oag.ca.gov/system/files/B3245_V3_PMID_SMF_0.PDF"
+      }
+    ],
     "unfetchable": 0
   }
 }
