@@ -1,7 +1,22 @@
 {
-  "run_at": "2026-12-21T15:09:53+00:00",
+  "run_at": "2026-12-22T13:59:34+00:00",
   "health": {
     "counts": {
+      "sec_edgar": 28,
+      "hhs": 105,
+      "maine_ag": 0,
+      "california_ag": 74,
+      "texas_ag": 107,
+      "washington_ag": 7,
+      "vermont_ag": 93,
+      "oregon_doj": 35,
+      "south_carolina": 17,
+      "hibp": 9,
+      "ransomware_live": 100,
+      "rss": 22,
+      "mastodon": 26
+    },
+    "previous_counts": {
       "sec_edgar": 27,
       "hhs": 105,
       "maine_ag": 0,
@@ -16,21 +31,6 @@
       "rss": 21,
       "mastodon": 22
     },
-    "previous_counts": {
-      "sec_edgar": 27,
-      "hhs": 106,
-      "maine_ag": 0,
-      "california_ag": 77,
-      "texas_ag": 98,
-      "washington_ag": 7,
-      "vermont_ag": 87,
-      "oregon_doj": 36,
-      "south_carolina": 16,
-      "hibp": 11,
-      "ransomware_live": 100,
-      "rss": 20,
-      "mastodon": 21
-    },
     "problems": [
       "maine_ag: zero candidates two runs in a row"
     ],
@@ -39,27 +39,29 @@
   "links": {
     "checked": 20,
     "dead": [
-      "http://healthitsecurity.com/news/physical-therapy-facility-reports-data-security-incident",
-      "https://topclassactions.com/lawsuit-settlements/lawsuit-news/volvo-group-discloses-data-breach-after-hr-supplier-attack/;",
-      "https://databreaches.net/2026/10/20/attorney-general-tong-announces-625000-settlement-with-frontier-over-data-breach/",
-      "http://healthitsecurity.com/2013/06/18/ark-va-experiences-1100-patient-health-data-breach/",
-      "http://www.dothaneagle.com/news/crime_court/article_5de3944c-f3e2-11e2-b14c-001a4bcf6878.html"
+      "http://www.centralderm.net/protects.html;",
+      "http://advancedspineandpaincenter.com/newsroom/;",
+      "http://kimt.com/2016/11/08/skimming-found-at-local-banks-customers-out-thousands-of-dollars/",
+      "http://doj.nh.gov/consumer/security-breaches/documents/american-stock-20120413.pdf",
+      "https://www.databreaches.net/uk-devon-doctors-surgery-says-sorry-for-data-breach/",
+      "https://www.databreaches.net/pa-king-of-prussia-dental-associates-and-pediatric-dentistry-of-collegeville-notify-patients-after-finding-computer-intrusion/",
+      "http://www.politico.com/blogs/media/2013/05/sharyl-attkissons-computers-compromised-164456.html"
     ],
-    "dead_rate": 0.25
+    "dead_rate": 0.35
   },
   "quotes": {
     "checked": 20,
     "confirmed": 18,
     "missing": [
       {
-        "id": "d1c91cf60c63bb97c21c5114b691a17ffef4c69f",
-        "org": "Longwood Management Corporation",
-        "url": "https://oag.ca.gov/system/files/Longwood%20Notice%20Template_0.PDF"
+        "id": "0730b5d20bf4f09749ffe4b8a0c9c91a74344f5d",
+        "org": "Ticketcounter",
+        "url": "https://haveibeenpwned.com/Breach/Ticketcounter"
       },
       {
-        "id": "9d3f0fe47c1192c9d0491b8855cf808e05ec8dec",
-        "org": "Sutter Medical Foundation",
-        "url": "https://oag.ca.gov/system/files/B3245_V3_PMID_SMF_0.PDF"
+        "id": "a8ea1fa24a4797c73c8d0231e9e509a4bb4c4f1f",
+        "org": "Petco",
+        "url": "https://oag.ca.gov/system/files/Petco%20PetPass_CA%20App%20%26%20Sample_0.pdf"
       }
     ],
     "unfetchable": 0
