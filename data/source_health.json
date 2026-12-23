@@ -1,7 +1,22 @@
 {
-  "run_at": "2026-12-22T13:59:34+00:00",
+  "run_at": "2026-12-23T13:49:09+00:00",
   "health": {
     "counts": {
+      "sec_edgar": 28,
+      "hhs": 100,
+      "maine_ag": 0,
+      "california_ag": 74,
+      "texas_ag": 107,
+      "washington_ag": 7,
+      "vermont_ag": 93,
+      "oregon_doj": 0,
+      "south_carolina": 0,
+      "hibp": 9,
+      "ransomware_live": 100,
+      "rss": 25,
+      "mastodon": 25
+    },
+    "previous_counts": {
       "sec_edgar": 28,
       "hhs": 105,
       "maine_ag": 0,
@@ -16,21 +31,6 @@
       "rss": 22,
       "mastodon": 26
     },
-    "previous_counts": {
-      "sec_edgar": 27,
-      "hhs": 105,
-      "maine_ag": 0,
-      "california_ag": 74,
-      "texas_ag": 96,
-      "washington_ag": 7,
-      "vermont_ag": 89,
-      "oregon_doj": 35,
-      "south_carolina": 15,
-      "hibp": 9,
-      "ransomware_live": 100,
-      "rss": 21,
-      "mastodon": 22
-    },
     "problems": [
       "maine_ag: zero candidates two runs in a row"
     ],
@@ -39,29 +39,32 @@
   "links": {
     "checked": 20,
     "dead": [
-      "http://www.centralderm.net/protects.html;",
-      "http://advancedspineandpaincenter.com/newsroom/;",
-      "http://kimt.com/2016/11/08/skimming-found-at-local-banks-customers-out-thousands-of-dollars/",
-      "http://doj.nh.gov/consumer/security-breaches/documents/american-stock-20120413.pdf",
-      "https://www.databreaches.net/uk-devon-doctors-surgery-says-sorry-for-data-breach/",
-      "https://www.databreaches.net/pa-king-of-prussia-dental-associates-and-pediatric-dentistry-of-collegeville-notify-patients-after-finding-computer-intrusion/",
-      "http://www.politico.com/blogs/media/2013/05/sharyl-attkissons-computers-compromised-164456.html"
+      "http://thehackerspost.com/2013/08/cyber-crime-pakistan-international-airline-pia-72-million-etickets-stolen.html",
+      "https://justice.oregon.gov/consumer/DataBreach/#DNA%20Diagnostics%20Center%20%28DDC%29-2021-12-09",
+      "https://www.zimeye.net/shocking-theft-of-secure-criminal-records-at-gutu-magistrates-court/",
+      "https://justice.oregon.gov/consumer/DataBreach/#Sapiens%20Americas%20Corporation-2023-07-14",
+      "http://www.scmagazine.com/york-hospital-breach-compromises-pii-of-1400-employees/article/479549/"
     ],
-    "dead_rate": 0.35
+    "dead_rate": 0.25
   },
   "quotes": {
     "checked": 20,
-    "confirmed": 18,
+    "confirmed": 17,
     "missing": [
       {
-        "id": "0730b5d20bf4f09749ffe4b8a0c9c91a74344f5d",
-        "org": "Ticketcounter",
-        "url": "https://haveibeenpwned.com/Breach/Ticketcounter"
+        "id": "adf453022d75e2e034bcac6c1c7413d0b94917d7",
+        "org": "South Korean Ministry of Justice",
+        "url": "https://infosec.exchange/@beyondmachines1/117790925668825747"
       },
       {
-        "id": "a8ea1fa24a4797c73c8d0231e9e509a4bb4c4f1f",
-        "org": "Petco",
-        "url": "https://oag.ca.gov/system/files/Petco%20PetPass_CA%20App%20%26%20Sample_0.pdf"
+        "id": "25370f758d7bb114042926fc0f515f778dc4ae7c",
+        "org": "Mailchimp",
+        "url": "https://mailchimp.com/en-gb/january-2023-security-incident/"
+      },
+      {
+        "id": "b942c56bd671c9ddd22995345a0eeb4b83b1829b",
+        "org": "NHS",
+        "url": "https://www.infosecurity-magazine.com/news/nhs-100-email-accounts-hijacked/"
       }
     ],
     "unfetchable": 0
