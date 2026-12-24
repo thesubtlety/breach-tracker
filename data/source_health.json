@@ -1,7 +1,22 @@
 {
-  "run_at": "2026-12-23T13:49:09+00:00",
+  "run_at": "2026-12-24T13:52:43+00:00",
   "health": {
     "counts": {
+      "sec_edgar": 0,
+      "hhs": 94,
+      "maine_ag": 0,
+      "california_ag": 77,
+      "texas_ag": 100,
+      "washington_ag": 10,
+      "vermont_ag": 90,
+      "oregon_doj": 35,
+      "south_carolina": 19,
+      "hibp": 9,
+      "ransomware_live": 100,
+      "rss": 25,
+      "mastodon": 22
+    },
+    "previous_counts": {
       "sec_edgar": 28,
       "hhs": 100,
       "maine_ag": 0,
@@ -16,21 +31,6 @@
       "rss": 25,
       "mastodon": 25
     },
-    "previous_counts": {
-      "sec_edgar": 28,
-      "hhs": 105,
-      "maine_ag": 0,
-      "california_ag": 74,
-      "texas_ag": 107,
-      "washington_ag": 7,
-      "vermont_ag": 93,
-      "oregon_doj": 35,
-      "south_carolina": 17,
-      "hibp": 9,
-      "ransomware_live": 100,
-      "rss": 22,
-      "mastodon": 26
-    },
     "problems": [
       "maine_ag: zero candidates two runs in a row"
     ],
@@ -39,32 +39,27 @@
   "links": {
     "checked": 20,
     "dead": [
-      "http://thehackerspost.com/2013/08/cyber-crime-pakistan-international-airline-pia-72-million-etickets-stolen.html",
-      "https://justice.oregon.gov/consumer/DataBreach/#DNA%20Diagnostics%20Center%20%28DDC%29-2021-12-09",
-      "https://www.zimeye.net/shocking-theft-of-secure-criminal-records-at-gutu-magistrates-court/",
-      "https://justice.oregon.gov/consumer/DataBreach/#Sapiens%20Americas%20Corporation-2023-07-14",
-      "http://www.scmagazine.com/york-hospital-breach-compromises-pii-of-1400-employees/article/479549/"
+      "http://www.scmagazine.com/fbi-arrests-hacker-who-may-have-ties-to-anonymous/article/312259/",
+      "http://www.wcpo.com/news/local-news/hamilton-county/cincinnati/uc-health-privacy-breach-affects-1064-patients;",
+      "http://doj.nh.gov/consumer/security-breaches/documents/bellacor-20120822.pdf",
+      "http://www.databreaches.net/fashion-to-figure-notifying-customers-of-payment-card-compromise/;",
+      "http://www.nj.com/south/index.ssf/2014/10/following_acme_financial_data_breach_nj_consumer_affairs_says_watch_your_web_info.html;"
     ],
     "dead_rate": 0.25
   },
   "quotes": {
     "checked": 20,
-    "confirmed": 17,
+    "confirmed": 18,
     "missing": [
       {
-        "id": "adf453022d75e2e034bcac6c1c7413d0b94917d7",
-        "org": "South Korean Ministry of Justice",
-        "url": "https://infosec.exchange/@beyondmachines1/117790925668825747"
+        "id": "5f0d8f06af657830e47124bbd858ad1f0c4ca184",
+        "org": "Smart Dental Care",
+        "url": "https://mastodon.social/@greyhathacker/117703523282643296"
       },
       {
-        "id": "25370f758d7bb114042926fc0f515f778dc4ae7c",
-        "org": "Mailchimp",
-        "url": "https://mailchimp.com/en-gb/january-2023-security-incident/"
-      },
-      {
-        "id": "b942c56bd671c9ddd22995345a0eeb4b83b1829b",
-        "org": "NHS",
-        "url": "https://www.infosecurity-magazine.com/news/nhs-100-email-accounts-hijacked/"
+        "id": "5df154bc314c0b4aca0471f94d663efb7730ccdc",
+        "org": "Spoutible",
+        "url": "https://haveibeenpwned.com/Breach/Spoutible"
       }
     ],
     "unfetchable": 0
