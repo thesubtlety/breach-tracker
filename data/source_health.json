@@ -1,7 +1,22 @@
 {
-  "run_at": "2026-12-27T13:11:06+00:00",
+  "run_at": "2026-12-28T16:36:35+00:00",
   "health": {
     "counts": {
+      "sec_edgar": 26,
+      "hhs": 87,
+      "maine_ag": 0,
+      "california_ag": 66,
+      "texas_ag": 90,
+      "washington_ag": 8,
+      "vermont_ag": 75,
+      "oregon_doj": 31,
+      "south_carolina": 18,
+      "hibp": 12,
+      "ransomware_live": 100,
+      "rss": 27,
+      "mastodon": 27
+    },
+    "previous_counts": {
       "sec_edgar": 26,
       "hhs": 93,
       "maine_ag": 0,
@@ -16,21 +31,6 @@
       "rss": 26,
       "mastodon": 19
     },
-    "previous_counts": {
-      "sec_edgar": 26,
-      "hhs": 94,
-      "maine_ag": 0,
-      "california_ag": 67,
-      "texas_ag": 90,
-      "washington_ag": 8,
-      "vermont_ag": 75,
-      "oregon_doj": 31,
-      "south_carolina": 18,
-      "hibp": 10,
-      "ransomware_live": 100,
-      "rss": 23,
-      "mastodon": 29
-    },
     "problems": [
       "maine_ag: zero candidates two runs in a row"
     ],
@@ -38,21 +38,22 @@
   },
   "links": {
     "checked": 20,
-    "dead": [
-      "http://www.scmagazine.com/antiwarcom-server-hacked-during-fundraiser/article/347143/",
-      "http://www.phiprivacy.net/union-labor-life-insurance-notifies-46771-after-laptop-with-personal-info-was-stolen-from-their-offices/;",
-      "http://setexasrecord.com/stories/511050985-alleged-breach-of-medical-records-prompts-woman-to-sue-houston-cardiology-center"
-    ],
-    "dead_rate": 0.15
+    "dead": [],
+    "dead_rate": 0.0
   },
   "quotes": {
     "checked": 20,
-    "confirmed": 19,
+    "confirmed": 18,
     "missing": [
       {
-        "id": "7c4e54f1f1007977923c507acb0f9064fe58a275",
-        "org": "Spokane Regional Health District",
-        "url": "https://srhd.org/news/2022/notice-of-release-of-personal-information-due-to-unauthorized-breach-1"
+        "id": "a31eefd7348bf2d0744b63d4b1f5dff4cc552375",
+        "org": "Troy Hunt",
+        "url": "https://haveibeenpwned.com/Breach/TroyHuntMailchimpList"
+      },
+      {
+        "id": "60d66231af6aa900a201f777ea0fe7f3404d0c2e",
+        "org": "Daiichi Kosho",
+        "url": "https://mastodon.social/@netsecio/117433960992986937"
       }
     ],
     "unfetchable": 0
