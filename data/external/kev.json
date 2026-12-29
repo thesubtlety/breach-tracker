@@ -11695,6 +11695,13 @@
 "ransomware": "Unknown",
 "vendor": "Microsoft"
 },
+"CVE-2026-139968": {
+"added": "2026-12-28",
+"name": "Six Apart Movable Type Code Injection Vulnerability",
+"product": "Movable Type",
+"ransomware": "Unknown",
+"vendor": "Six Apart"
+},
 "CVE-2026-140097": {
 "added": "2026-12-11",
 "name": "Vite Improper Encoding or Escaping of Output Vulnerability",
@@ -11828,6 +11835,13 @@
 "ransomware": "Unknown",
 "vendor": "Acronis"
 },
+"CVE-2026-152654": {
+"added": "2026-12-28",
+"name": "SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+"product": "SMA1000 Appliances",
+"ransomware": "Unknown",
+"vendor": "SonicWall"
+},
 "CVE-2026-15409": {
 "added": "2026-07-14",
 "name": "SonicWall SMA1000 Appliances Server-Side Request Forgery Vulnerability",
@@ -11869,6 +11883,13 @@
 "product": "MiCollab",
 "ransomware": "Unknown",
 "vendor": "Mitel"
+},
+"CVE-2026-155261": {
+"added": "2026-12-28",
+"name": "Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability",
+"product": "Rocket Terminal Emulator",
+"ransomware": "Unknown",
+"vendor": "Rocket Software"
 },
 "CVE-2026-156441": {
 "added": "2026-12-23",
@@ -12964,7 +12985,7 @@
 },
 "CVE-2026-8467": {
 "added": null,
-"checked": "2026-11-28",
+"checked": "2026-12-29",
 "name": null,
 "nvd_published": "2026-05-20",
 "product": null,

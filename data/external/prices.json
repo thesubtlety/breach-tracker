@@ -9869,6 +9869,14 @@
 "cik": 1901799,
 "ticker": null
 },
+"d20b785417b4f3daa398488b64b720433811780d": {
+"cik": 708781,
+"closes": {},
+"complete": false,
+"filed": "2026-12-28",
+"ticker": "CASS",
+"tried_nasdaq": true
+},
 "d3ef68a878d4748cf3d1b7f365cf9251ce944efb": {
 "cik": 4977,
 "closes": {
