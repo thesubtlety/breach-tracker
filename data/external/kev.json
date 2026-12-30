@@ -4291,6 +4291,13 @@
 "ransomware": "Unknown",
 "vendor": "Sophos"
 },
+"CVE-2020-15175": {
+"added": "2026-12-29",
+"name": "Teclib GLPI Files or Directories Accessible to External Parties Vulnerability",
+"product": "GLPI",
+"ransomware": "Unknown",
+"vendor": "GLPI Project / Teclib"
+},
 "CVE-2020-15415": {
 "added": "2024-09-30",
 "name": "DrayTek Multiple Vigor Routers OS Command Injection Vulnerability",
@@ -11814,6 +11821,22 @@
 "ransomware": "Unknown",
 "vendor": "Fortinet"
 },
+"CVE-2026-149358": {
+"added": "2026-12-29",
+"name": "CAREL boss Supervisors Use of Weak Credentials Vulnerability",
+"product": "boss Supervisors",
+"ransomware": "Unknown",
+"vendor": "CAREL"
+},
+"CVE-2026-149407": {
+"added": null,
+"checked": "2026-12-30",
+"name": null,
+"nvd_published": "2026-12-21",
+"product": null,
+"ransomware": null,
+"vendor": null
+},
 "CVE-2026-151754": {
 "added": "2026-12-17",
 "name": "Barracuda Email Security Gateway OS Command Injection Vulnerability",
@@ -11911,6 +11934,13 @@
 "product": "Endpoint Manager (EPM)",
 "ransomware": "Unknown",
 "vendor": "Ivanti"
+},
+"CVE-2026-161211": {
+"added": "2026-12-29",
+"name": "Validator Nu.Validator Improper Control of Generation of Code Vulnerability",
+"product": "Nu.Validator",
+"ransomware": "Unknown",
+"vendor": "Validator"
 },
 "CVE-2026-16232": {
 "added": "2026-07-22",
@@ -12590,6 +12620,13 @@
 "product": "Security Gateway",
 "ransomware": "Known",
 "vendor": "Check Point"
+},
+"CVE-2026-52728": {
+"added": "2026-12-29",
+"name": "pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability",
+"product": "GenericObject",
+"ransomware": "Unknown",
+"vendor": "pluginsGLPI"
 },
 "CVE-2026-5281": {
 "added": "2026-04-01",
