@@ -1,7 +1,22 @@
 {
-  "run_at": "2026-12-30T14:19:02+00:00",
+  "run_at": "2026-12-31T14:32:03+00:00",
   "health": {
     "counts": {
+      "sec_edgar": 26,
+      "hhs": 75,
+      "maine_ag": 0,
+      "california_ag": 63,
+      "texas_ag": 132,
+      "washington_ag": 5,
+      "vermont_ag": 125,
+      "oregon_doj": 51,
+      "south_carolina": 16,
+      "hibp": 12,
+      "ransomware_live": 100,
+      "rss": 24,
+      "mastodon": 29
+    },
+    "previous_counts": {
       "sec_edgar": 27,
       "hhs": 84,
       "maine_ag": 0,
@@ -16,21 +31,6 @@
       "rss": 25,
       "mastodon": 26
     },
-    "previous_counts": {
-      "sec_edgar": 27,
-      "hhs": 84,
-      "maine_ag": 0,
-      "california_ag": 66,
-      "texas_ag": 123,
-      "washington_ag": 7,
-      "vermont_ag": 103,
-      "oregon_doj": 31,
-      "south_carolina": 18,
-      "hibp": 12,
-      "ransomware_live": 100,
-      "rss": 28,
-      "mastodon": 29
-    },
     "problems": [
       "maine_ag: zero candidates two runs in a row"
     ],
@@ -39,16 +39,25 @@
   "links": {
     "checked": 20,
     "dead": [
-      "https://www.databreaches.net/mn-colorado-center-for-reproductive-medicine-in-minneapolis-warns-clients-of-data-breach/;",
-      "https://healthitsecurity.com/news/health-data-breach-compromised-phi-on-566k-cno-customers;",
-      "http://healthitsecurity.com/news/calif.-facility-reports-two-healthcare-data-breaches"
+      "http://www.itproportal.com/2013/04/15/pentagon-data-breach-sees-half-million-guantanamo-emails-leaked/",
+      "http://newsok.com/article/5551260",
+      "http://www.wkbw.com/news/patient-information-compromised-in-security-breach",
+      "https://www.thestar.com/news/gta/2018/04/04/driveher-ride-sharing-app-for-women-suspends-service-after-data-breach-exposes-personal-information.html",
+      "http://www.scmagazine.com.au/News/288661,fairfax-microsites-hacked.aspx",
+      "http://www.atg.state.vt.us/assets/files/Republic%20Services%20Security%20Breach%20ltrt%20consumer.pdf;http://doj.nh.gov/consumer/security-breaches/documents/republic-services-20130826.pdf"
     ],
-    "dead_rate": 0.15
+    "dead_rate": 0.3
   },
   "quotes": {
     "checked": 19,
-    "confirmed": 19,
-    "missing": [],
+    "confirmed": 18,
+    "missing": [
+      {
+        "id": "b467051d05edac36757be428230ec15ca73733b5",
+        "org": "Fireworks AI",
+        "url": "https://infosec.exchange/@cyberworldops/117591108215338068"
+      }
+    ],
     "unfetchable": 1
   }
 }
